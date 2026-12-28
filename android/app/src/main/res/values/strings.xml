@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">VeloTrans</string>
+    <string name="process_text_label">Dịch (VeloTrans)</string>
+    <string name="accessibility_service_label">VeloTrans Bong Bóng Dịch</string>
+    <string name="accessibility_service_description">Hiển thị bong bóng dịch nổi và chụp nhanh màn hình không cần quay phát (zero-cast), giữ CPU ở mức 0% khi chờ.</string>
+
+    <!-- Main Tabs -->
+    <string name="tab_home">Trang chủ</string>
+    <string name="tab_glossary">Từ điển</string>
+    <string name="tab_history">Lịch sử</string>
+    <string name="tab_settings">Cài đặt</string>
+
+    <!-- Actions / Modes -->
+    <string name="mode_fullscreen">Dịch tất cả</string>
+    <string name="mode_region">Kéo vùng dịch</string>
+    <string name="mode_select_copy">Bôi đen &amp; Copy</string>
+    <string name="mode_auto">Dịch tự động</string>
+    <string name="action_show_bubble">Hiện bong bóng dịch</string>
+    <string name="action_hide_bubble">Ẩn bong bóng dịch</string>
+    <string name="action_enable_a11y">Bật Dịch Vụ Bong Bóng (Trợ Năng)</string>
+
+    <!-- Zero-Cast 1-Step Setup -->
+    <string name="setup_card_title">Thiết lập 1 bước (Zero-Cast)</string>
+    <string name="setup_card_desc">Không popup quay màn hình • Không icon ghi hình thanh trạng thái • Không thông báo chạy nền.</string>
+    <string name="setup_restricted_note">Mẹo Android 13–16: Nếu công tắc Trợ năng bị khóa khi cài APK ngoài, hãy mở Thông tin ứng dụng VeloTrans → menu ⋮ (góc phải) → Cho phép cài đặt bị hạn chế (chỉ cần 1 lần).</string>
+    <string name="perm_battery_simple">Tắt tối ưu pin (Chống tắt nền)</string>
+
+    <!-- General UI -->
+    <string name="copied">Đã sao chép</string>
+    <string name="saved_favorite">Đã lưu vào yêu thích</string>
+    <string name="removed_favorite">Đã bỏ yêu thích</string>
+    <string name="no_text_detected">Không phát hiện văn bản</string>
+    <string name="translating">Đang dịch…</string>
+    <string name="clear_cache_done">Đã xóa bộ nhớ đệm dịch</string>
+    <string name="glossary_saved">Đã lưu thuật ngữ</string>
+    <string name="error_network">Lỗi mạng — hãy kiểm tra kết nối Internet</string>
+</resources>

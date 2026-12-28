@@ -1,0 +1,26 @@
+# Rust build artifacts
+rust-core/target/
+rust-core/Cargo.lock
+
+# Android / Gradle
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+*.iml
+.idea/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Binary artifacts (rebuilt from source in CI)
+*.apk
+*.aab
+*.so
+*.keystore
+*.jks
+android/app/src/main/jniLibs/
+
+# OS / Editor
+.DS_Store
+*.log

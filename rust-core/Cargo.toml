@@ -1,0 +1,37 @@
+[package]
+name = "velotrans-core"
+version = "1.0.0"
+edition = "2021"
+description = "Ultra-lightweight Rust core engine for VeloTrans Android screen translator"
+
+[lib]
+name = "velotrans_core"
+crate-type = ["cdylib", "staticlib", "rlib"]
+
+[[bin]]
+name = "uniffi-bindgen"
+path = "uniffi-bindgen.rs"
+required-features = ["cli"]
+
+[features]
+default = []
+cli = ["uniffi/cli"]
+
+[dependencies]
+uniffi = { version = "0.28" }
+tokio = { version = "1.42", default-features = false, features = ["rt", "rt-multi-thread", "net", "time", "sync"] }
+reqwest = { version = "0.12", default-features = false, features = ["rustls-tls-webpki-roots", "json", "http2"] }
+rusqlite = { version = "0.32", features = ["bundled"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+thiserror = "1.0"
+xxhash-rust = { version = "0.8", features = ["xxh3"] }
+lru = "0.12"
+regex = "1.11"
+
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+strip = true
+panic = "abort"
